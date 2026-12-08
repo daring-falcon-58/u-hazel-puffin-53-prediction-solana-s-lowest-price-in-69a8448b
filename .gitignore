@@ -1,0 +1,8 @@
+kit/
+kit.tar.gz
+sol_1d.json
+sol_1h.json
+sol_24hr.json
+SUBMIT-READY.md
+__pycache__/
+output/
